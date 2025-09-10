@@ -1,0 +1,2 @@
+# IOT-based-agriculture-guided-un-maned-arial-vehicle
+A precision-ag UAV that autonomously follows planned flight paths, collects crop/soil/health data (RGB + multispectral/thermal), optionally applies spray/spot treatments, and streams telemetry and processed insights to a cloud dashboard using IoT links. Use cases: crop health monitoring targeted pesticide/fertilizer spraying, irrigation assessment.
